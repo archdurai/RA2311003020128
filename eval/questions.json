@@ -1,0 +1,14 @@
+[
+  {
+    "id": "retrieval-001",
+    "query": "Python Pandas data cleaning and analysis experience",
+    "resume": "Archana is a computer science student. Skills include Python, SQL, Pandas, NumPy, Matplotlib, MySQL, Power BI and Excel. She has experience cleaning datasets, validating data, transforming tables and building dashboards.",
+    "relevant_chunk_indices": [0]
+  },
+  {
+    "id": "retrieval-002",
+    "query": "Cloud DevOps internship and cloud operations exposure",
+    "resume": "Archana completed a Cloud DevOps internship at Movate. Her academic background is computer science. She has also studied SQL and Power BI and built data analytics projects.",
+    "relevant_chunk_indices": [0]
+  }
+]
